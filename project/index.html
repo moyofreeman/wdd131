@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Halisupi High School</title>
+  <meta name="author" content="Freeman Moyo">
+  <meta name="description" content="Halisupi High School in Matabeleland South, Zimbabwe: mission, news from the Head and the termly calendar of events.">
+  <link rel="icon" href="images/favicon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/large-screen.css">
+  <script src="scripts/main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <a class="brand" href="index.html">
+    <img src="images/logo.webp" alt="" width="48" height="48">
+    <span class="name">Halisupi High School<span class="motto">Thutho Kebopelo Bosafeleng</span></span>
+  </a>
+  <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="curriculum.html">Curriculum</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+  </nav>
+</header>
+<main id="main">
+  <figure class="hero">
+    <img src="images/hero.webp" alt="Illustration of Halisupi High School building at sunrise" width="1200" height="500">
+    <figcaption>Welcome to Halisupi High School</figcaption>
+  </figure>
+
+  <section class="colored-section" aria-labelledby="mission">
+    <h2 id="mission">Our Mission</h2>
+    <p>Halisupi High School exists to give every learner a holistic education that builds academic strength, practical skills, good character and a sense of service to the community.</p>
+  </section>
+
+  <section class="split" aria-labelledby="head-word">
+    <div>
+      <h2 id="head-word">Word from the Head</h2>
+      <p>Welcome to Halisupi. Our teachers, parents and learners work together so that each child can reach their potential. We invite you to explore our curriculum, learn how to enrol and visit us in Matabeleland South.</p>
+      <p><a class="cta-button" href="admissions.html">Enquire about admission</a></p>
+    </div>
+    <div class="announcement">
+      <h3>Why Halisupi?</h3>
+      <p>A caring school community, a broad curriculum and activities beyond the classroom.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="calendar">
+    <h2 id="calendar">Termly Calendar of Events</h2>
+    <div class="toolbar">
+      <label for="term-filter">Show events for:</label>
+      <select id="term-filter">
+        <option value="all">All terms</option>
+        <option value="1">Term 1</option>
+        <option value="2">Term 2</option>
+        <option value="3">Term 3</option>
+      </select>
+      <span id="event-count" aria-live="polite"></span>
+    </div>
+    <ul id="event-list" class="event-list"></ul>
+    <p>Dates may change; please confirm with the school office.</p>
+  </section>
+</main>
+<footer>
+  <div class="footer-grid">
+    <div>
+      <p class="footer-brand"><img src="images/logo.webp" alt="" width="40" height="40" loading="lazy">Halisupi High School</p>
+      <p>Holistic education in Matabeleland South, Zimbabwe.</p>
+    </div>
+    <div>
+      <h2>Quick Links</h2>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="curriculum.html">Curriculum</a></li>
+        <li><a href="admissions.html">Admissions</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="references.html">References</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>School Address</h2>
+      <address>
+        Halisupi High School<br>
+        Gwanda District<br>
+        Matabeleland South, Zimbabwe<br>
+        Tel: +263 000 000 000<!-- TODO: real school number -->
+      </address>
+    </div>
+    <div>
+      <h2>Head's Address</h2>
+      <address>
+        The School Head<br>
+        Halisupi High School<br>
+        P. O. Box 000, Gwanda<!-- TODO: real postal address -->
+      </address>
+    </div>
+    <div>
+      <h2>Follow Us</h2>
+      <ul>
+        <li><a href="https://www.facebook.com/">Facebook</a></li>
+        <li><a href="https://www.instagram.com/">Instagram</a></li>
+        <li><a href="https://www.whatsapp.com/channel/">WhatsApp Channel</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="copyright">&copy; <span id="year">2026</span> Halisupi High School. Website by Freeman Moyo.</p>
+</footer>
+</body>
+</html>

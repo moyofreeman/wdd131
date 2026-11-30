@@ -1,0 +1,19 @@
+/* Tablet and larger */
+@media (min-width: 48em) {
+  main { padding: 2rem; }
+  .nav-toggle { display: none; }
+  .site-nav { display: block; width: auto; }
+  .site-nav ul { display: flex; gap: 1.5rem; }
+  .site-nav a { border-top: none; padding: 0.5rem 0; }
+  .hero img { height: 24rem; }
+  .cards { grid-template-columns: repeat(2, 1fr); }
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: start; }
+  .footer-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* Desktop */
+@media (min-width: 64em) {
+  .cards { grid-template-columns: repeat(3, 1fr); }
+  .footer-grid { grid-template-columns: repeat(5, 1fr); }
+  header, footer { padding: 1.5rem 3rem; }
+}

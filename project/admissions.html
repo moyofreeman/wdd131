@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admissions | Halisupi High School</title>
+  <meta name="author" content="Freeman Moyo">
+  <meta name="description" content="How to enrol at Halisupi High School: documents required, fees and an online enquiry form.">
+  <link rel="icon" href="images/favicon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/large-screen.css">
+  <script src="scripts/main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <a class="brand" href="index.html">
+    <img src="images/logo.webp" alt="" width="48" height="48">
+    <span class="name">Halisupi High School<span class="motto">Thutho Kebopelo Bosafeleng</span></span>
+  </a>
+  <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="curriculum.html">Curriculum</a></li>
+          <li><a href="admissions.html" aria-current="page">Admissions</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+  </nav>
+</header>
+<main id="main">
+  <h1>Admissions</h1>
+  <div class="split">
+    <section aria-labelledby="docs">
+      <h2 id="docs">Documents Required</h2>
+      <ul>
+        <li>Learner's birth certificate (copy)</li>
+        <li>Most recent school report or transfer letter</li>
+        <li>Parent or guardian's identity document (copy)</li>
+        <li>Two passport-size photographs</li>
+      </ul>
+    </section>
+    <section aria-labelledby="fees">
+      <h2 id="fees">Fee Structure</h2>
+      <table>
+        <caption>Fees per learner</caption>
+        <thead><tr><th scope="col">Item</th><th scope="col">Amount</th></tr></thead>
+        <tbody id="fee-body"></tbody>
+      </table>
+    </section>
+  </div>
+
+  <section aria-labelledby="enquire">
+    <h2 id="enquire">Admission Enquiry</h2>
+    <form id="enquiry-form" novalidate>
+      <fieldset>
+        <legend>Parent or guardian</legend>
+        <label for="parent">Full name</label>
+        <input id="parent" name="parent" type="text" autocomplete="name" required>
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+        <label for="phone">Phone number</label>
+        <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+      </fieldset>
+      <fieldset>
+        <legend>Learner</legend>
+        <label for="learner">Learner's full name</label>
+        <input id="learner" name="learner" type="text" required>
+        <label for="form">Form applying for</label>
+        <select id="form" name="form" required>
+          <option value="">Choose a form</option>
+          <option value="1">Form 1</option>
+          <option value="2">Form 2</option>
+          <option value="3">Form 3</option>
+          <option value="4">Form 4</option>
+        </select>
+      </fieldset>
+      <label for="notes">Questions or comments</label>
+      <textarea id="notes" name="notes" rows="4"></textarea>
+      <button class="cta-button" type="submit">Send enquiry</button>
+      <p id="form-message" class="form-message" role="status"></p>
+    </form>
+  </section>
+</main>
+<footer>
+  <div class="footer-grid">
+    <div>
+      <p class="footer-brand"><img src="images/logo.webp" alt="" width="40" height="40" loading="lazy">Halisupi High School</p>
+      <p>Holistic education in Matabeleland South, Zimbabwe.</p>
+    </div>
+    <div>
+      <h2>Quick Links</h2>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="curriculum.html">Curriculum</a></li>
+        <li><a href="admissions.html">Admissions</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="references.html">References</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>School Address</h2>
+      <address>
+        Halisupi High School<br>
+        Gwanda District<br>
+        Matabeleland South, Zimbabwe<br>
+        Tel: +263 000 000 000<!-- TODO: real school number -->
+      </address>
+    </div>
+    <div>
+      <h2>Head's Address</h2>
+      <address>
+        The School Head<br>
+        Halisupi High School<br>
+        P. O. Box 000, Gwanda<!-- TODO: real postal address -->
+      </address>
+    </div>
+    <div>
+      <h2>Follow Us</h2>
+      <ul>
+        <li><a href="https://www.facebook.com/">Facebook</a></li>
+        <li><a href="https://www.instagram.com/">Instagram</a></li>
+        <li><a href="https://www.whatsapp.com/channel/">WhatsApp Channel</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="copyright">&copy; <span id="year">2026</span> Halisupi High School. Website by Freeman Moyo.</p>
+</footer>
+</body>
+</html>
